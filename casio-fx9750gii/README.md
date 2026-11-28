@@ -1,6 +1,6 @@
 # Casio fx-9750GII programs: A-level Maths & Physics
 
-14 Casio Basic programs. `g1m/` has the files to transfer, and `src/` has readable listings you can type in by hand.
+15 Casio Basic programs. `g1m/` has the files to transfer, and `src/` has readable listings you can type in by hand.
 
 ## Programs
 
@@ -13,6 +13,7 @@
 | BINEXP | Maths | (a+bx)ⁿ expansion coefficients for any n (including negative/fractional) + validity |
 | VECTOR | Maths | 3D vectors: magnitudes, dot product, angle between, cross product |
 | TRIANGLE | Maths | SSS / SAS / AAS / SSA (includes the ambiguous case), plus area |
+| EXACT | Maths | Turns a decimal into exact form: fractions, surds (√3/2, 2√5/3), π multiples (2π/3), a+b√n forms like (1+√5)/4, and (√6+√2)/4 |
 | SERIES | Maths | Arithmetic/geometric: nth term, Sₙ, S∞ |
 | SUVAT | Physics | Enter any 3 of s,u,v,a,t. Type **EXP 99** (shows `ᴇ99`) for each unknown |
 | PROJ | Physics | Projectile from a height: components, max height, time of flight, range, impact velocity |

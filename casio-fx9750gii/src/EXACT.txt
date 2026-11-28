@@ -1,0 +1,230 @@
+ClrText
+"EXACT VALUE FINDER"
+"1:DEG  2:RAD"?→M
+M=1⇒Deg
+M=2⇒Rad
+"VALUE, E.G. COS 30"?→X
+ClrText
+Locate 1,1,"DECIMAL:"
+Locate 1,2,X
+If X=0
+Then
+Locate 1,4,"EXACT: 0"
+Stop
+IfEnd
+1→S
+X<0⇒(-)1→S
+Abs X→X
+0→F
+X²→Y
+For 1→B To 400
+YB→A
+If Abs (A-Int (A+0.5))<1ᴇ(-)8×(A+1)
+Then
+1→F
+Break
+IfEnd
+Next
+If F=1
+Then
+Int (A+0.5)→A
+AB→N
+N>1ᴇ6⇒0→F
+IfEnd
+If F=1
+Then
+Int (√N+0.5)→K
+While Int (N÷K²)≠N÷K²
+K-1→K
+WhileEnd
+N÷K²→M
+K→U
+B→V
+While V≠0
+U-VInt (U÷V)→W
+V→U
+W→V
+WhileEnd
+K÷U→K
+B÷U→B
+Locate 1,4,"EXACT:"
+1→C
+If S<0
+Then
+Locate C,5,"-"
+C+1→C
+IfEnd
+If K≠1 Or M=1
+Then
+Locate C,5,K
+C+Int (log K)+1→C
+IfEnd
+If M≠1
+Then
+Locate C,5,"√"
+C+1→C
+Locate C,5,M
+C+Int (log M)+1→C
+IfEnd
+If B≠1
+Then
+Locate C,5,"/"
+Locate C+1,5,B
+IfEnd
+Stop
+IfEnd
+X÷π→Y
+For 1→Q To 60
+YQ→P
+If Abs (P-Int (P+0.5))<1ᴇ(-)8×(P+1)
+Then
+1→F
+Break
+IfEnd
+Next
+If F=1
+Then
+Int (P+0.5)→P
+Locate 1,4,"EXACT:"
+1→C
+If S<0
+Then
+Locate C,5,"-"
+C+1→C
+IfEnd
+If P≠1
+Then
+Locate C,5,P
+C+Int (log P)+1→C
+IfEnd
+Locate C,5,"π"
+C+1→C
+If Q≠1
+Then
+Locate C,5,"/"
+Locate C+1,5,Q
+IfEnd
+Stop
+IfEnd
+Locate 1,7,"SEARCHING..."
+For 1→Q To 12
+For 2→N To 7
+If N≠4
+Then
+For (-)12→B To 12
+If B≠0
+Then
+QX-B√N→A
+Int (Abs A+0.5)→R
+If Abs (Abs A-R)<1ᴇ(-)8×(R+1)
+Then
+1→F
+Break
+IfEnd
+IfEnd
+Next
+IfEnd
+F=1⇒Break
+Next
+F=1⇒Break
+Next
+Locate 1,7,"            "
+If F=1
+Then
+A<0⇒(-)R→A
+A≥0⇒R→A
+SA→A
+SB→B
+Locate 1,4,"EXACT:"
+1→C
+If Q≠1
+Then
+Locate C,5,"("
+C+1→C
+IfEnd
+If A<0
+Then
+Locate C,5,"-"
+C+1→C
+IfEnd
+If A≠0
+Then
+Locate C,5,Abs A
+C+Int (log (Abs A))+1→C
+IfEnd
+If B<0
+Then
+Locate C,5,"-"
+Else
+Locate C,5,"+"
+IfEnd
+C+1→C
+If Abs B≠1
+Then
+Locate C,5,Abs B
+C+Int (log (Abs B))+1→C
+IfEnd
+Locate C,5,"√"
+Locate C+1,5,N
+C+2→C
+If Q≠1
+Then
+Locate C,5,")/"
+Locate C+2,5,Q
+IfEnd
+Stop
+IfEnd
+Locate 1,7,"SEARCHING..."
+For 1→Q To 12
+For 2→R To 30
+For (-)1→J To 1 Step 2
+QX-J√R→D
+If D>0
+Then
+D²→P
+Int (P+0.5)→I
+If Abs (P-I)<1ᴇ(-)8×(P+1) And I≥2
+Then
+1→F
+Break
+IfEnd
+IfEnd
+Next
+F=1⇒Break
+Next
+F=1⇒Break
+Next
+Locate 1,7,"            "
+If F=1
+Then
+Locate 1,4,"EXACT:"
+1→C
+If S<0
+Then
+Locate C,5,"-"
+C+1→C
+IfEnd
+If Q≠1
+Then
+Locate C,5,"("
+C+1→C
+IfEnd
+Locate C,5,"√"
+Locate C+1,5,I
+C+1+Int (log I)+1→C
+If J>0
+Then
+Locate C,5,"+√"
+Else
+Locate C,5,"-√"
+IfEnd
+Locate C+2,5,R
+C+2+Int (log R)+1→C
+If Q≠1
+Then
+Locate C,5,")/"
+Locate C+2,5,Q
+IfEnd
+Stop
+IfEnd
+Locate 1,4,"NO SIMPLE EXACT FORM"
