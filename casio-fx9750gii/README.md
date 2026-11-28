@@ -32,7 +32,7 @@ Notes:
 3. In FA-124, import `g1m/ALL.g1m` (or individual files), then drag the programs to the calculator.
 4. The programs show up in **PRGM**.
 
-> ⚠️ I had no way to test the `.g1m` files on a real calculator. I generated them from my knowledge of Casio's file format and token codes. If FA-124 rejects a file, or a program shows garbage or a Syntax ERROR, type that program in from `src/` instead (guide below). Tell me which one failed and I'll fix it. To rebuild after editing a listing, run `python3 build.py`.
+> ⚠️ The `.g1m` files haven't been tested on a real calculator. The file layout and every command code have been checked against the open-source Cahute project's documentation of Casio's format. If FA-124 rejects a file, or a program shows garbage or a Syntax ERROR, type that program in from `src/` instead (guide below). Tell me which one failed and I'll fix it. To rebuild after editing a listing, run `python3 build.py`.
 
 ## Typing a program in by hand
 
