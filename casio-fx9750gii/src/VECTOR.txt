@@ -1,0 +1,25 @@
+Deg
+ClrText
+"VECTOR A: X,Y,Z"
+"X"?→A
+"Y"?→B
+"Z"?→C
+"VECTOR B: X,Y,Z"
+"X"?→D
+"Y"?→E
+"Z"?→F
+√(A²+B²+C²)→M
+√(D²+E²+F²)→N
+AD+BE+CF→P
+"MAGNITUDE A="
+M◢
+"MAGNITUDE B="
+N◢
+"A.B="
+P◢
+"ANGLE (DEG)="
+cos⁻¹ (P÷(MN))◢
+"AXB: I,J,K ="
+BF-CE◢
+CD-AF◢
+AE-BD◢

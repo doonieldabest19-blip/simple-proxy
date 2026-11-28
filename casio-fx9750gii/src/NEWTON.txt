@@ -1,0 +1,19 @@
+ClrText
+"NEWTON-RAPHSON"
+"EDIT PROG FX FIRST:"
+"F=F(X)  D=F'(X)"
+"X0"?→X
+"ITERATIONS"?→N
+ClrText
+For 1→I To N
+Prog "FX"
+If D=0
+Then
+"F'(X)=0, STOPPED"
+Stop
+IfEnd
+X-F÷D→X◢
+Next
+Prog "FX"
+"F(X) AT ROOT="
+F◢

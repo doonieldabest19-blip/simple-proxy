@@ -1,0 +1,25 @@
+ClrText
+"1:PRODUCT/QUOTIENT"
+"2:SUM/DIFFERENCE"
+"OPTION"?→M
+"HOW MANY QUANTITIES"?→N
+0→S
+For 1→I To N
+"VALUE"?→X
+"ABS UNCERTAINTY"?→D
+If M=1
+Then
+"POWER"?→P
+S+Abs (P)×Abs (D÷X)×100→S
+Else
+S+D→S
+IfEnd
+Next
+If M=1
+Then
+"TOTAL % UNCERTAINTY="
+S◢
+Else
+"TOTAL ABS UNCERT="
+S◢
+IfEnd

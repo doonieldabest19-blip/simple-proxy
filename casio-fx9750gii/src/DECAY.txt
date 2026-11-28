@@ -1,0 +1,36 @@
+ClrText
+"1:RADIOACTIVE"
+"2:CAPACITOR DISCHRG"
+"3:CAPACITOR CHARGE"
+"OPTION"?→M
+If M=1
+Then
+"HALF-LIFE"?→H
+ln 2÷H→L
+"DECAY CONSTANT="
+L◢
+"INITIAL N0 OR A0"?→N
+"TIME T (SAME UNITS)"?→T
+"N OR A AT T="
+Ne^((-)LT)◢
+"TARGET N OR A"?→X
+"TIME TO REACH="
+ln (N÷X)÷L◢
+Else
+"R (OHMS)"?→R
+"C (FARADS)"?→C
+"TIME CONSTANT RC="
+RC◢
+"V0 (SUPPLY/START)"?→V
+"TIME T"?→T
+If M=2
+Then
+"V AT T="
+Ve^((-)T÷(RC))◢
+Else
+"V AT T="
+V(1-e^((-)T÷(RC)))◢
+IfEnd
+"TIME TO HALVE="
+RCln 2◢
+IfEnd

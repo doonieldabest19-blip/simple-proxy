@@ -1,0 +1,15 @@
+ClrText
+"1:SUM (R SERIES)"
+"2:RECIP (R PARALLEL)"
+"(CAPACITORS: SWAP)"
+"OPTION"?→M
+"HOW MANY"?→N
+0→S
+For 1→I To N
+"VALUE"?→R
+M=1⇒S+R→S
+M=2⇒S+R⁻¹→S
+Next
+M=2⇒S⁻¹→S
+"TOTAL="
+S◢

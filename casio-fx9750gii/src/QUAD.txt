@@ -1,0 +1,28 @@
+ClrText
+"AX²+BX+C=0"
+"A"?→A
+"B"?→B
+"C"?→C
+B²-4AC→D
+"DISCRIMINANT"
+D◢
+If D≥0
+Then
+((-)B+√D)÷(2A)→X
+((-)B-√D)÷(2A)→Y
+"X1="
+X◢
+"X2="
+Y◢
+Else
+"NO REAL ROOTS"
+"COMPLEX: P+/-QI, P="
+(-)B÷(2A)◢
+"Q="
+√((-)D)÷Abs (2A)◢
+IfEnd
+"A(X+P)²+Q  P="
+B÷(2A)◢
+"Q="
+C-B²÷(4A)◢
+"VERTEX=(-P,Q)"

@@ -1,0 +1,34 @@
+ClrText
+"1:ARITHMETIC"
+"2:GEOMETRIC"
+"OPTION"?→M
+"FIRST TERM A"?→A
+If M=1
+Then
+"COMMON DIFF D"?→D
+"N"?→N
+"NTH TERM="
+A+(N-1)D◢
+"SUM OF N TERMS="
+N÷2×(2A+(N-1)D)◢
+Else
+"COMMON RATIO R"?→R
+"N"?→N
+"NTH TERM="
+AR^(N-1)◢
+If R≠1
+Then
+"SUM OF N TERMS="
+A(1-R^N)÷(1-R)◢
+Else
+"SUM OF N TERMS="
+NA◢
+IfEnd
+If Abs R<1
+Then
+"SUM TO INFINITY="
+A÷(1-R)◢
+Else
+"NO SUM TO INFINITY"
+IfEnd
+IfEnd

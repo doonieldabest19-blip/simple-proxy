@@ -1,0 +1,73 @@
+Deg
+ClrText
+"SIDES A,B,C OPPOSITE"
+"ANGLES A,B,C"
+"1:SSS  2:SAS"
+"3:AAS  4:SSA"
+"OPTION"?→M
+If M=1
+Then
+"SIDE A"?→A
+"SIDE B"?→B
+"SIDE C"?→C
+IfEnd
+If M=2
+Then
+"SIDE A"?→A
+"SIDE B"?→B
+"ANGLE C"?→R
+√(A²+B²-2ABcos R)→C
+IfEnd
+If M≤2
+Then
+cos⁻¹ ((B²+C²-A²)÷(2BC))→P
+cos⁻¹ ((A²+C²-B²)÷(2AC))→Q
+180-P-Q→R
+IfEnd
+If M=3
+Then
+"ANGLE A"?→P
+"ANGLE B"?→Q
+"SIDE A"?→A
+180-P-Q→R
+Asin Q÷sin P→B
+Asin R÷sin P→C
+IfEnd
+If M=4
+Then
+"SIDE A"?→A
+"SIDE B"?→B
+"ANGLE A"?→P
+Bsin P÷A→S
+If S>1
+Then
+"NO TRIANGLE"
+Stop
+IfEnd
+sin⁻¹ S→Q
+180-P-Q→R
+Asin R÷sin P→C
+IfEnd
+"SIDES A,B,C:"
+A◢
+B◢
+C◢
+"ANGLES A,B,C:"
+P◢
+Q◢
+R◢
+"AREA="
+0.5ABsin R◢
+If M=4
+Then
+If P<Q
+Then
+"2ND SOLUTION (AMBIG)"
+"ANGLE B="
+180-Q→Q◢
+"ANGLE C="
+180-P-Q→R◢
+"SIDE C="
+Asin R÷sin P◢
+IfEnd
+IfEnd

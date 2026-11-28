@@ -1,0 +1,27 @@
+Deg
+ClrText
+"PROJECTILE (G=9.81)"
+"SPEED U"?→U
+"ANGLE ABOVE HORIZ"?→θ
+"LAUNCH HEIGHT"?→H
+9.81→G
+Ucos θ→X
+Usin θ→Y
+"UX="
+X◢
+"UY="
+Y◢
+"TIME TO MAX HEIGHT="
+Y÷G◢
+"MAX HEIGHT="
+H+Y²÷(2G)◢
+(Y+√(Y²+2GH))÷G→T
+"TIME OF FLIGHT="
+T◢
+"RANGE="
+XT◢
+Y-GT→V
+"IMPACT SPEED="
+√(X²+V²)◢
+"ANGLE BELOW HORIZ="
+tan⁻¹ (Abs V÷X)◢

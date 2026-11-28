@@ -1,0 +1,89 @@
+ClrText
+"SUVAT: ENTER 3 VALUES"
+"UNKNOWN: TYPE EXP 99"
+1ᴇ99→K
+"S"?→S
+"U"?→U
+"V"?→V
+"A"?→A
+"T"?→T
+0→Z
+S≠K⇒Z+1→Z
+U≠K⇒Z+2→Z
+V≠K⇒Z+4→Z
+A≠K⇒Z+8→Z
+T≠K⇒Z+16→Z
+0→W
+If Z=7
+Then
+(V²-U²)÷(2S)→A
+2S÷(U+V)→T
+IfEnd
+If Z=11
+Then
+√(U²+2AS)→V
+1→W
+A≠0⇒(V-U)÷A→T
+A=0⇒S÷U→T
+IfEnd
+If Z=13
+Then
+√(V²-2AS)→U
+1→W
+A≠0⇒(V-U)÷A→T
+A=0⇒S÷V→T
+IfEnd
+If Z=14
+Then
+(V²-U²)÷(2A)→S
+(V-U)÷A→T
+IfEnd
+If Z=19
+Then
+2(S-UT)÷T²→A
+U+AT→V
+IfEnd
+If Z=21
+Then
+2(VT-S)÷T²→A
+V-AT→U
+IfEnd
+If Z=22
+Then
+(U+V)T÷2→S
+(V-U)÷T→A
+IfEnd
+If Z=25
+Then
+S÷T-AT÷2→U
+U+AT→V
+IfEnd
+If Z=26
+Then
+UT+AT²÷2→S
+U+AT→V
+IfEnd
+If Z=28
+Then
+V-AT→U
+(U+V)T÷2→S
+IfEnd
+If S=K Or U=K Or V=K Or A=K Or T=K
+Then
+"NEED EXACTLY 3 KNOWN"
+Stop
+IfEnd
+"S="
+S◢
+"U="
+U◢
+"V="
+V◢
+"A="
+A◢
+"T="
+T◢
+If W=1
+Then
+"NOTE: ROOT MAY BE +/-"
+IfEnd

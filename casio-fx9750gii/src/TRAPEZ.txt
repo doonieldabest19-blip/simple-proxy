@@ -1,0 +1,18 @@
+ClrText
+"TRAPEZIUM RULE"
+"LOWER LIMIT"?→A
+"UPPER LIMIT"?→B
+"NO. OF STRIPS"?→N
+(B-A)÷N→H
+"H="
+H◢
+0→S
+For 0→I To N
+"X="
+A+IH◢
+"Y"?→Y
+S+2Y→S
+I=0⇒Y→F
+Next
+"AREA APPROX="
+H÷2×(S-F-Y)◢

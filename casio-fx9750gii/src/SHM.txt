@@ -1,0 +1,23 @@
+ClrText
+"SIMPLE HARMONIC"
+"AMPLITUDE A"?→A
+"1:PERIOD  2:FREQ"?→M
+If M=1
+Then
+"PERIOD T"?→T
+Else
+"FREQUENCY F"?→F
+F⁻¹→T
+IfEnd
+2π÷T→W
+"OMEGA="
+W◢
+"MAX SPEED="
+AW◢
+"MAX ACCELERATION="
+AW²◢
+"DISPLACEMENT X"?→X
+"SPEED AT X (+/-)="
+W√(A²-X²)◢
+"ACCELERATION AT X="
+(-)W²X◢

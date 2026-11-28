@@ -1,0 +1,17 @@
+ClrText
+"(A+BX)^N EXPANSION"
+"A"?→A
+"B"?→B
+"N"?→N
+"TERMS (MAX 6)"?→K
+K>6⇒6→K
+ClrText
+Locate 1,1,"X^R  COEFFICIENT"
+1→C
+For 0→R To K-1
+Locate 1,R+2,R
+Locate 6,R+2,A^N×C
+C×(N-R)÷(R+1)×B÷A→C
+Next
+"VALID FOR ABS(X)<"
+Abs (A÷B)◢
